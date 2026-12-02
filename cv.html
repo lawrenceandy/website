@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Your Name – CV</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,800&family=Figtree:wght@400;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+  <script>
+    // Visitors who have not logged in are sent back to the first page.
+    if (sessionStorage.getItem("loggedIn") !== "yes") { window.location.replace("index.html"); }
+  </script>
+</head>
+<body>
+  <nav class="nav" aria-label="Main">
+    <a href="index.html">Home</a>
+    <a href="about.html">About me</a>
+    <a href="cv.html" aria-current="page">My CV</a>
+  </nav>
+
+  <main class="page">
+    <header class="cv-head">
+      <div>
+        <h1>Your Full Name</h1>
+        <p class="cv-role">Your job title</p>
+      </div>
+      <button class="btn" onclick="window.print()">Print or save as PDF</button>
+    </header>
+
+    <p class="contact-line">
+      <span>City, Country</span>
+      <a href="mailto:you@example.com">you@example.com</a>
+      <span>+00 000 000 0000</span>
+    </p>
+
+    <section class="cv-section">
+      <h2>Profile</h2>
+      <p>Two or three sentences that sum up your experience, your strongest skills, and the kind of work you want to do next.</p>
+    </section>
+
+    <section class="cv-section">
+      <h2>Experience</h2>
+      <ol class="timeline">
+        <li>
+          <h3>Job title, Company name</h3>
+          <p class="when">2023 to now</p>
+          <ul>
+            <li>What you did, with a result if you have one.</li>
+            <li>Another responsibility or achievement.</li>
+          </ul>
+        </li>
+        <li>
+          <h3>Job title, Company name</h3>
+          <p class="when">2021 to 2023</p>
+          <ul>
+            <li>What you did, with a result if you have one.</li>
+            <li>Another responsibility or achievement.</li>
+          </ul>
+        </li>
+      </ol>
+    </section>
+
+    <section class="cv-section">
+      <h2>Education</h2>
+      <ul class="plain-list">
+        <li>
+          <h3>Degree or course name</h3>
+          <p>School or university, 2017 to 2021</p>
+        </li>
+        <li>
+          <h3>Senior high school</h3>
+          <p>School name, 2015 to 2017</p>
+        </li>
+      </ul>
+    </section>
+
+    <section class="cv-section">
+      <h2>Skills</h2>
+      <ul class="chips" style="margin-top:0">
+        <li>Skill one</li>
+        <li>Skill two</li>
+        <li>Skill three</li>
+        <li>Skill four</li>
+        <li>Skill five</li>
+      </ul>
+    </section>
+
+    <section class="cv-section">
+      <h2>Languages</h2>
+      <p>English (fluent), Filipino (native)</p>
+    </section>
+
+    <section class="cv-section">
+      <h2>References</h2>
+      <p>Available on request.</p>
+    </section>
+  </main>
+
+  <footer class="foot">© Your Name</footer>
+</body>
+</html>

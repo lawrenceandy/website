@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Your Name – About me</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,800&family=Figtree:wght@400;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+  <script>
+    // Visitors who have not logged in are sent back to the first page.
+    if (sessionStorage.getItem("loggedIn") !== "yes") { window.location.replace("index.html"); }
+  </script>
+</head>
+<body>
+  <nav class="nav" aria-label="Main">
+    <a href="index.html">Home</a>
+    <a href="about.html" aria-current="page">About me</a>
+    <a href="cv.html">My CV</a>
+  </nav>
+
+  <main class="page">
+    <h1>About me</h1>
+
+    <div class="about-grid">
+      <!-- Replace this box with: <img src="your-photo.jpg" alt="Photo of Your Name"> -->
+      <div class="photo">Your photo goes here</div>
+
+      <div>
+        <dl class="facts">
+          <div><dt>Full name</dt><dd>Your Full Name</dd></div>
+          <div><dt>Birthday</dt><dd>Month Day, Year</dd></div>
+          <div><dt>Lives in</dt><dd>City, Country</dd></div>
+          <div><dt>Email</dt><dd><a href="mailto:you@example.com">you@example.com</a></dd></div>
+          <div><dt>Phone</dt><dd>+00 000 000 0000</dd></div>
+          <div><dt>Languages</dt><dd>English, Filipino</dd></div>
+          <div><dt>Social</dt><dd><a href="#">your-handle</a></dd></div>
+        </dl>
+      </div>
+    </div>
+
+    <section class="bio">
+      <h2>A little about me</h2>
+      <p>Write two or three sentences here about who you are, what you do, and what you care about. Keep it simple and sound like yourself.</p>
+
+      <h2 style="margin-top:2rem">Things I enjoy</h2>
+      <ul class="chips">
+        <li>Hobby one</li>
+        <li>Hobby two</li>
+        <li>Hobby three</li>
+        <li>Hobby four</li>
+      </ul>
+    </section>
+  </main>
+
+  <footer class="foot">© Your Name</footer>
+</body>
+</html>
